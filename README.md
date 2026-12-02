@@ -149,3 +149,5 @@ Robot Simulator which integrates well with ROS.
 * [Awesome ROS2](https://github.com/fkromer/awesome-ros2)
 
 * [Awesome Python](https://github.com/vinta/awesome-python)
+
+* [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai)
